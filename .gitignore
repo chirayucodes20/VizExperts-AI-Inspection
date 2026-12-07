@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated outputs
+outputs/diagnostics/
+outputs/annotated/
+outputs/reports/
+
+# Python cache
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VizExperts assignment data
+dataset/
+outputs/
+venv/
